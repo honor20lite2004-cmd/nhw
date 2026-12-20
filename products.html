@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Ngwe Htae Wunn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="bg-white shadow-md sticky top-0 z-50 px-4 md:px-16 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3 min-w-max">
+        <img src="logo.png" alt="Ngwe Htae Wunn Logo" class="h-12 w-auto object-contain flex-shrink-0">
+        <span class="font-bold text-lg md:text-xl text-[#064e3b] tracking-tight whitespace-nowrap">NGWE HTAE WUNN CO., LTD</span>
+    </div>
+    
+    <div class="hidden lg:flex space-x-8 font-semibold text-sm">
+        <a href="index.html" class="hover:text-[#059669] transition">HOME</a>
+        <a href="about.html" class="hover:text-[#059669] transition">ABOUT US</a>
+        <a href="products.html" class="text-[#059669]">PRODUCTS</a> 
+        <a href="contact.html" class="hover:text-[#059669] transition">CONTACT US</a>
+    </div>
+    <a href="contact.html" class="btn-primary px-5 py-2 rounded font-bold text-sm hidden sm:inline-block">GET IN TOUCH</a>
+</nav>
+
+    <section class="py-16 px-4 md:px-16">
+        <button onclick="history.back()" class="text-[#059669] font-semibold text-sm mb-4 flex items-center">
+            <i class="fas fa-arrow-left mr-2"></i>
+            <span>Back to Home</span>
+        </button>
+        <h2 class="text-3xl font-bold text-center mb-2">Medical Equipment Portfolio</h2>
+        <p class="text-gray-500 text-center mb-10">High-grade engineering for advanced healthcare setups.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            <div class="bg-white border rounded-lg p-4 text-center shadow-sm">
+                <img src="Ultrasound.jpg" class="mx-auto mb-4 rounded">
+                <h3 class="font-bold text-sm uppercase">Diagnostic Ultrasound</h3>
+                <p class="text-xs text-gray-400 mt-1">High-definition imaging system</p>
+            </div>
+            <div class="bg-white border rounded-lg p-4 text-center shadow-sm">
+                <img src="patient_monitor.jpg" class="mx-auto mb-4 rounded">
+                <h3 class="font-bold text-sm uppercase">Patient Monitor</h3>
+                <p class="text-xs text-gray-400 mt-1">Real-time vital sign tracking</p>
+            </div>
+            <div class="bg-white border rounded-lg p-4 text-center shadow-sm">
+                <img src="X-ray.jpg" class="mx-auto mb-4 rounded">
+                <h3 class="font-bold text-sm uppercase">Digital X-Ray System</h3>
+                <p class="text-xs text-gray-400 mt-1">Low-dose high-efficiency imaging</p>
+            </div>
+            <div class="bg-white border rounded-lg p-4 text-center shadow-sm">
+                <img src="biochemistry-analyzer.jpg" class="mx-auto mb-4 rounded">
+                <h3 class="font-bold text-sm uppercase">Biochemistry Analyzer</h3>
+                <p class="text-xs text-gray-400 mt-1">Automated laboratory solutions</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

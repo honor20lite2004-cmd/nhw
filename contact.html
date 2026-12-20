@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ngwe Htae Wunn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="bg-white shadow-md sticky top-0 z-50 px-4 md:px-16 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3 min-w-max">
+        <img src="logo.png" alt="Ngwe Htae Wunn Logo" class="h-12 w-auto object-contain flex-shrink-0">
+        <span class="font-bold text-lg md:text-xl text-[#064e3b] tracking-tight whitespace-nowrap">NGWE HTAE WUNN CO., LTD</span>
+    </div>
+    
+    <div class="hidden lg:flex space-x-8 font-semibold text-sm">
+        <a href="index.html" class="hover:text-[#059669] transition">HOME</a>
+        <a href="about.html" class="hover:text-[#059669] transition">ABOUT US</a>
+        <a href="products.html" class="hover:text-[#059669] transition">PRODUCTS</a>
+        <a href="contact.html" class="text-[#059669]">CONTACT US</a> 
+    </div>
+    <a href="contact.html" class="btn-primary px-5 py-2 rounded font-bold text-sm hidden sm:inline-block">GET IN TOUCH</a>
+</nav>
+
+    <section class="py-16 px-4 md:px-16 max-w-6xl mx-auto">
+        <button onclick="history.back()" class="text-[#059669] font-semibold text-sm mb-4 flex items-center">
+            <i class="fas fa-arrow-left mr-2"></i>
+            <span>Back to Home</span>
+        </button>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-4">Connect With Our Team</h2>
+                <p class="text-gray-500 mb-6">Have questions about equipment specs or procurement quotes? Drop us a message.</p>
+                <div class="space-y-4 text-sm text-gray-600">
+                    <p><strong>Address:</strong> No. 21, Lanthit Residence, Hlaing, Yangon.</p>
+                    <p><strong>Phone:</strong> +95 9 7629 22727</p>
+                    <p><strong>Email:</strong> info@ngwehtaewun.com</p>
+                </div>
+            </div>
+            
+           <form id="contact-form" class="space-y-4">
+    <input type="text" name="name" placeholder="Name" class="w-full border p-3 rounded bg-white focus:outline-[#059669]" required>
+    <input type="email" name="email" placeholder="Email" class="w-full border p-3 rounded bg-white focus:outline-[#059669]" required>
+    <textarea name="message" placeholder="Your Inquiry" rows="5" class="w-full border p-3 rounded bg-white focus:outline-[#059669]" required></textarea>
+    <button type="submit" class="btn-primary w-full font-bold py-3 rounded transition">SUBMIT INQUIRY</button>
+    <p id="form-status" class="text-center text-sm font-semibold mt-2"></p>
+</form>
+
+<script>
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const data = new FormData(form);
+
+        fetch('https://formspree.io/f/mojgdazj', {
+            method: 'POST',
+            body: data,
+            headers: { 'Accept': 'application/json' }
+        }).then(response => {
+            if (response.ok) {
+                status.textContent = "သင့်စာတိုကို အောင်မြင်စွာ လက်ခံရရှိပါပြီ";
+                status.classList.add('text-[#059669]');
+                form.reset();
+            } else {
+                status.textContent = "အမှားတစ်ခုခု ဖြစ်ပွားနေပါသည၊ ထပ်ကြိုးစားကြည့်ပါ";
+                status.classList.add('text-red-600');
+            }
+        }).catch(() => {
+            status.textContent = "အမှားတစ်ခုခု ဖြစ်ပွားနေပါသည်၊ ထပ်ကြိုးစားကြည့်ပါ";
+            status.classList.add('text-red-600');
+        });
+    });
+</script>
+            </form>
+        </div>
+    </section>
+</body>
+</html>

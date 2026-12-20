@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngwe Htae Wunn Co., Ltd | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-[#059669] text-white text-[13px] py-2 px-4 md:px-16 flex justify-between items-center">
+        <div><i class="fas fa-phone mr-1"></i> +95 9 7629 22727</div>
+        <div class="hidden md:block"><i class="fas fa-map-marker-alt mr-1"></i> No. 21, Lanthit Residence, Hlaing, Yangon</div>
+        <div class="flex space-x-4">
+            <a href="#" class="hover:text-gray-200"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="hover:text-gray-200"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow-md sticky top-0 z-50 px-4 md:px-16 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3 min-w-max">
+        <img src="logo.png" alt="Ngwe Htae Wunn Logo" class="h-12 w-auto object-contain flex-shrink-0">
+        <span class="font-bold text-lg md:text-xl text-[#16a34a] tracking-tight whitespace-nowrap">NGWE HTAE WUNN CO., LTD</span>
+    </div>
+    
+    <div class="hidden lg:flex space-x-8 font-semibold text-sm">
+        <a href="index.html" class="text-[#059669]">HOME</a> 
+        <a href="about.html" class="hover:text-[#059669] transition">ABOUT US</a>
+        <a href="products.html" class="hover:text-[#059669] transition">PRODUCTS</a>
+        <a href="contact.html" class="hover:text-[#059669] transition">CONTACT US</a>
+    </div>
+    <a href="contact.html" class="btn-primary px-5 py-2 rounded font-bold text-sm hidden sm:inline-block">GET IN TOUCH</a>
+
+    <button id="menu-toggle" class="lg:hidden text-gray-700 focus:outline-none">
+        <i class="fas fa-bars text-xl"></i>
+    </button>
+    <div id="mobile-menu" class="hidden lg:hidden flex-col bg-white shadow-md absolute top-full left-0 w-full px-4 py-4 space-y-3 font-semibold text-sm z-40">
+        <a href="index.html" class="hover:text-[#059669] ">HOME</a>
+        <a href="about.html" class="hover:text-[#059669] ">ABOUT US</a>
+        <a href="products.html" class="hover:text-[#059669]">PRODUCTS</a>
+        <a href="contact.html" class="hover:text-[#059669]">CONTACT US</a>
+    </div>
+</nav>
+
+    <section class="hero-section h-[550px] flex items-center px-4 md:px-16">
+        <div class="max-w-2xl">
+            <h4 class="text-[#059669] font-bold tracking-widest text-sm mb-2 uppercase">Your Trusted Partner in</h4>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-[#111827] leading-tight mb-4">HEALTHCARE <br><span class="text-[#059669]">EXCELLENCE</span></h1>
+            <p class="text-gray-600 text-base md:text-lg mb-6">Ngwe Htae Wunn Co., Ltd is a leading medical trading company in Myanmar, providing high-quality diagnostic devices and laboratory supplies.</p>
+            <div class="flex space-x-4">
+                <a href="products.html" class="btn-primary px-6 py-3 rounded-md font-bold flex items-center">EXPLORE PRODUCTS <i class="fas fa-arrow-right ml-2"></i></a>
+                <a href="about.html" class="border-2 border-gray-400 px-6 py-3 rounded-md font-bold hover:bg-white/50">LEARN MORE</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-4 md:px-16 -mt-10 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-[#059669] text-center cursor-pointer hover:shadow-xl transition" onclick="openModal('quality')">
+                <i class="fas fa-shield-alt text-3xl text-[#059669] mb-3"></i>
+                <h3 class="font-bold mb-1">QUALITY ASSURANCE</h3>
+                <p class="text-xs text-gray-500">Premium medical devices meeting global standards.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-[#059669] text-center cursor-pointer hover:shadow-xl transition" onclick="openModal('supply')">
+                <i class="fas fa-truck text-3xl text-[#059669] mb-3"></i>
+                <h3 class="font-bold mb-1">RELIABLE SUPPLY</h3>
+                <p class="text-xs text-gray-500">Fast delivery network to clinics and hospitals nationwide.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-[#059669] text-center cursor-pointer hover:shadow-xl transition" onclick="openModal('support')">
+                <i class="fas fa-hand-holding-heart text-3xl text-[#059669] mb-3"></i>
+                <h3 class="font-bold mb-1">24/7 SUPPORT</h3>
+                <p class="text-xs text-gray-500">Excellent engineering support and maintenance service.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#111827] text-gray-400 py-8 px-4 md:px-16 text-center text-xs border-t border-gray-800">
+        &copy; 2026 Ngwe Htae Wunn Co., Ltd. All Rights Reserved.
+    </footer>
+
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title" class="text-xl font-bold text-[#16a34a] mb-3"></h2>
+            <p id="modal-body" class="text-gray-600 leading-relaxed"></p>
+        </div>
+    </div>
+
+    <script>
+        const details = {
+            quality: {
+                title: "Quality Assurance",
+                body: "ကျွန်ုပ်တို့သည် ကမ္ဘာ့အဆင့်မီစံနှုန်းများနှင့်ကိုက်ညီသော ဆေးဘက်ဆိုင်ရာစက်ကိရိယာများကိုသာ တင်သွင်းဖြန့်ဖြူးပါသည်။ ကုန်ပစ္စည်းတိုင်းကို ထုတ်လုပ်သူထံမှ တိုက်ရိုက်တင်သွင်းပြီး၊ Yangon ရုံးတွင် အရည်အသွေးစစ်ဆေးမှုအဆင့်ဆင့်ကို ဖြတ်သန်းစေပါသည်။"
+            },
+            supply: {
+                title: "Reliable Supply",
+                body: "Myanmar တစ်နိုင်ငံလုံးရှိ ဆေးရုံ၊ ဆေးခန်းနှင့် ဓာတ်ခွဲခန်းများအား ချက်ချင်း cash on hand stock မှတဆင့် လျင်မြန်စွာ ပေးပို့ပေးနိုင်ပါသည်။ အရေးပေါ်အော်ဒါများကိုလည်း ဦးစားပေးဖြေရှင်းပေးပါသည်။"
+            },
+            support: {
+                title: "24/7 Support",
+                body: "ကျွမ်းကျင်အင်ဂျင်နီယာအဖွဲ့မှ ထောက်ပံ့ပေးနေပြီး၊ device installation၊ maintenance နှင့် troubleshooting များကို ၂၄ နာရီပတ်လုံး ဆက်သွယ်နိုင်ပါသည်။"
+            }
+        };
+
+        function openModal(key) {
+            document.getElementById('modal-title').innerText = details[key].title;
+            document.getElementById('modal-body').innerText = details[key].body;
+            document.getElementById('modal-overlay').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('modal-overlay').classList.remove('active');
+        }
+
+        
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+        document.getElementById('mobile-menu').classList.toggle('flex');
+    });
+</script>
+</body>
+</html>
